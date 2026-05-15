@@ -1,0 +1,64 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DONE — Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <div class="app">
+
+    <header class="header">
+      <div class="header-title">
+        <span class="logo">TODO website</span>
+        <span class="logo">  DONE</span>
+        <span class="subtitle">get it done.</span>
+      </div>
+      <div class="stats">
+        <span id="stat-done">0</span> / <span id="stat-total">0</span>
+        <span class="stat-label">completed</span>
+      </div>
+    </header>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <div class="input-section">
+      <div class="filter-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="active">Active</button>
+        <button class="tab" data-filter="done">Done</button>
+      </div>
+
+      <form class="add-form" id="add-form">
+        <input
+          type="text"
+          id="task-input"
+          class="task-input"
+          placeholder="Add a new task..."
+          autocomplete="off"
+          maxlength="120"
+        />
+        <button type="submit" class="add-btn">+</button>
+      </form>
+    </div>
+
+    <ul class="task-list" id="task-list">
+      <!-- Tasks rendered here by JS -->
+    </ul>
+
+    <footer class="footer">
+      <button id="clear-done" class="clear-btn">Clear completed</button>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
